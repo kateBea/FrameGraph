@@ -1,6 +1,6 @@
 # FrameGraph
-Simple implementation of a frame rendergraph
+Simple API agnostic implementation of a frame rendergraph.
 
 
-Sources:
+Implementing a Graphics API agnostic framgrepah based these resources:
 https://ipotrick.github.io/site/blogs/practical-efficient-rendergraphs/
