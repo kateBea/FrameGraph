@@ -1,6 +1,11 @@
 #include <iostream>
 
 int main() {
-    std::cout << "Hello, FrameGraph!" << std::endl;
+    // Create passes
+
+    // Build graph
+
+    // Execute graph
+
     return 0;
 }
